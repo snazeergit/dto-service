@@ -11,8 +11,11 @@ import org.springframework.stereotype.Service;
 
 import java.time.LocalDate;
 import java.util.List;
-
-@Service
+/**
+ * Service implementation for managing Employee entities without using ModelMapper.
+ * This implementation manually maps between entities and DTOs.
+ */
+//@Service
 public class EmployeeServiceImpl implements IEmployeeService {
 
     @Autowired
